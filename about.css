@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+/*header */
+.header {
+    background-color: #2874f0;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+/* About section */
+.about {
+    padding: 30px;
+    background-color: white;
+    margin: 20px;
+    border-radius: 5px;
+}
+.about h2 {
+    color: #2874f0;
+}
+.info {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+.box {
+    background-color: white;
+    padding: 20px;
+    width: 45%;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.why {
+    background-color: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 5px;
+}
+.why h2 {
+    color: #2874f0;
+}
+.why u1 {
+    list-style: none;
+    padding: 0;
+}
+.why u1 li {
+    padding: 8px 0;
+    font-size: 16px;
+}
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
